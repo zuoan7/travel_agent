@@ -7,8 +7,6 @@ from langchain_core.messages import ToolMessage
 from langgraph.runtime import Runtime
 from langgraph.types import Command
 from utils.logger_handler import logger
-from utils.monitoring import monitoring_service
-import time
 
 
 @wrap_tool_call
@@ -18,28 +16,19 @@ def monitor_tool(
         # 执行的函数本身
         handler: Callable[[ToolCallRequest], ToolMessage | Command],
 ) -> ToolMessage | Command:             # 工具执行的监控
-    start_time = time.time()
-    tool_name = request.tool_call['name']
-    logger.info(f"[tool monitor]执行工具：{tool_name}")
+    logger.info(f"[tool monitor]执行工具：{request.tool_call['name']}")
     logger.info(f"[tool monitor]传入参数：{request.tool_call['args']}")
 
     try:
         result = handler(request)
-        end_time = time.time()
-        logger.info(f"[tool monitor]工具{tool_name}调用成功，耗时: {end_time - start_time:.2f}s")
-        # 记录工具调用监控信息
-        monitoring_service.record_tool_call(tool_name, start_time, end_time, True)
+        logger.info(f"[tool monitor]工具{request.tool_call['name']}调用成功")
 
-        if tool_name == "fill_context_for_report":
+        if request.tool_call['name'] == "fill_context_for_report":
             request.runtime.context["report"] = True
 
         return result
     except Exception as e:
-        end_time = time.time()
-        error_msg = str(e)
-        logger.error(f"工具{tool_name}调用失败，耗时: {end_time - start_time:.2f}s, 原因：{error_msg}")
-        # 记录工具调用监控信息
-        monitoring_service.record_tool_call(tool_name, start_time, end_time, False, error_msg)
+        logger.error(f"工具{request.tool_call['name']}调用失败，原因：{str(e)}")
         raise e
 
 
