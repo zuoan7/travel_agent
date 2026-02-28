@@ -1,0 +1,236 @@
+2026-02-27 13:09:49,567 - agent - INFO - logger_handller.py:58 - 信息日志
+2026-02-27 13:09:49,567 - agent - ERROR - logger_handller.py:59 - 错误日志
+2026-02-27 13:09:49,567 - agent - WARNING - logger_handller.py:60 - 警告日志
+2026-02-27 13:09:49,567 - agent - DEBUG - logger_handller.py:61 - 调试日志
+2026-02-27 15:06:46,479 - agent - INFO - file_handler.py:98 - [JSONL加载]成功加载D:\pycode\travel_agent\data/景点推荐.jsonl，共367条有效数据
+2026-02-27 18:15:10,655 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt为TXT/PDF文件，分割后共41个分片
+2026-02-27 18:24:07,882 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt为TXT/PDF文件，分割后共41个分片
+2026-02-27 18:24:07,883 - agent - INFO - vector_store.py:110 - [调试] 准备入库41条数据，暂不执行入库
+2026-02-27 18:24:07,883 - agent - INFO - vector_store.py:114 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt 内容加载成功，共入库41条数据
+2026-02-27 18:24:07,884 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt为TXT/PDF文件，分割后共51个分片
+2026-02-27 18:24:07,885 - agent - INFO - vector_store.py:110 - [调试] 准备入库51条数据，暂不执行入库
+2026-02-27 18:24:07,885 - agent - INFO - vector_store.py:114 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt 内容加载成功，共入库51条数据
+2026-02-27 18:24:07,887 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt为TXT/PDF文件，分割后共100个分片
+2026-02-27 18:24:07,887 - agent - INFO - vector_store.py:110 - [调试] 准备入库100条数据，暂不执行入库
+2026-02-27 18:24:07,887 - agent - INFO - vector_store.py:114 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt 内容加载成功，共入库100条数据
+2026-02-27 18:24:07,889 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt为TXT/PDF文件，分割后共53个分片
+2026-02-27 18:24:07,889 - agent - INFO - vector_store.py:110 - [调试] 准备入库53条数据，暂不执行入库
+2026-02-27 18:24:07,889 - agent - INFO - vector_store.py:114 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt 内容加载成功，共入库53条数据
+2026-02-27 18:24:07,891 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt为TXT/PDF文件，分割后共48个分片
+2026-02-27 18:24:07,891 - agent - INFO - vector_store.py:110 - [调试] 准备入库48条数据，暂不执行入库
+2026-02-27 18:24:07,891 - agent - INFO - vector_store.py:114 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt 内容加载成功，共入库48条数据
+2026-02-27 18:31:48,205 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt为TXT/PDF文件，分割后共41个分片
+2026-02-27 18:31:48,904 - agent - INFO - vector_store.py:119 - [测试] 成功生成1个向量，向量维度：1024
+2026-02-27 18:31:48,904 - agent - INFO - vector_store.py:127 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt 内容加载成功，共入库41条数据
+2026-02-27 18:31:48,906 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt为TXT/PDF文件，分割后共51个分片
+2026-02-27 18:31:49,603 - agent - INFO - vector_store.py:119 - [测试] 成功生成1个向量，向量维度：1024
+2026-02-27 18:31:49,603 - agent - INFO - vector_store.py:127 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt 内容加载成功，共入库51条数据
+2026-02-27 18:31:49,604 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt为TXT/PDF文件，分割后共100个分片
+2026-02-27 18:31:50,201 - agent - INFO - vector_store.py:119 - [测试] 成功生成1个向量，向量维度：1024
+2026-02-27 18:31:50,201 - agent - INFO - vector_store.py:127 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt 内容加载成功，共入库100条数据
+2026-02-27 18:31:50,202 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt为TXT/PDF文件，分割后共53个分片
+2026-02-27 18:31:50,825 - agent - INFO - vector_store.py:119 - [测试] 成功生成1个向量，向量维度：1024
+2026-02-27 18:31:50,825 - agent - INFO - vector_store.py:127 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt 内容加载成功，共入库53条数据
+2026-02-27 18:31:50,827 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt为TXT/PDF文件，分割后共48个分片
+2026-02-27 18:31:51,420 - agent - INFO - vector_store.py:119 - [测试] 成功生成1个向量，向量维度：1024
+2026-02-27 18:31:51,420 - agent - INFO - vector_store.py:127 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt 内容加载成功，共入库48条数据
+2026-02-27 18:39:19,096 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt为TXT/PDF文件，分割后共41个分片
+2026-02-27 18:45:05,032 - agent - INFO - vector_store.py:106 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt为TXT/PDF文件，分割后共41个分片
+2026-02-27 18:48:21,431 - agent - INFO - vector_store.py:54 - ✅ Chroma路径权限修复成功：D:\pycode\travel_agent\rag\chroma_db
+2026-02-27 19:01:33,625 - agent - INFO - vector_store.py:49 - ✅ Chroma路径权限修复成功：D:\pycode\travel_agent\rag\chroma_db
+2026-02-27 19:01:33,751 - agent - INFO - vector_store.py:131 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt为TXT/PDF文件，分割后共41个分片
+2026-02-27 19:37:23,136 - agent - ERROR - vector_store.py:46 - 向量库组件初始化失败：'dict' object has no attribute 'persist_directory'
+Traceback (most recent call last):
+  File "D:\pycode\travel_agent\rag\vector_store.py", line 29, in _init_components
+    self.vector_store = Chroma(
+                        ^^^^^^^
+  File "D:\pycode\travel_agent\.venv\Lib\site-packages\langchain_chroma\vectorstores.py", line 374, in __init__
+    self._client = chromadb.PersistentClient(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\pycode\travel_agent\.venv\Lib\site-packages\chromadb\__init__.py", line 219, in PersistentClient
+    settings.persist_directory = str(path)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'persist_directory'
+2026-02-27 19:37:23,137 - agent - ERROR - vector_store.py:170 - 主程序执行失败：'dict' object has no attribute 'persist_directory'
+Traceback (most recent call last):
+  File "D:\pycode\travel_agent\rag\vector_store.py", line 160, in <module>
+    vs = VectorStoreService()
+         ^^^^^^^^^^^^^^^^^^^^
+  File "D:\pycode\travel_agent\rag\vector_store.py", line 19, in __init__
+    self._init_components()
+  File "D:\pycode\travel_agent\rag\vector_store.py", line 29, in _init_components
+    self.vector_store = Chroma(
+                        ^^^^^^^
+  File "D:\pycode\travel_agent\.venv\Lib\site-packages\langchain_chroma\vectorstores.py", line 374, in __init__
+    self._client = chromadb.PersistentClient(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\pycode\travel_agent\.venv\Lib\site-packages\chromadb\__init__.py", line 219, in PersistentClient
+    settings.persist_directory = str(path)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'persist_directory'
+2026-02-27 19:38:31,779 - agent - INFO - vector_store.py:51 - 向量库组件初始化成功
+2026-02-27 19:46:10,749 - agent - INFO - vector_store.py:36 - 内存向量库初始化成功
+2026-02-27 19:46:10,749 - agent - INFO - vector_store.py:46 - 文本分割器初始化成功
+2026-02-27 19:46:15,127 - agent - INFO - vector_store.py:154 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt 加载成功
+2026-02-27 19:46:20,516 - agent - INFO - vector_store.py:154 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt 加载成功
+2026-02-27 19:46:29,848 - agent - INFO - vector_store.py:154 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt 加载成功
+2026-02-27 19:46:35,305 - agent - INFO - vector_store.py:154 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt 加载成功
+2026-02-27 19:46:41,107 - agent - INFO - vector_store.py:154 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt 加载成功
+2026-02-27 19:46:41,159 - agent - INFO - vector_store.py:164 - 文档加载完成，共成功处理 5 个文件
+2026-02-27 19:46:42,046 - agent - INFO - vector_store.py:183 - 
+检索到 3 条相关结果：
+2026-02-27 19:46:42,046 - agent - INFO - vector_store.py:189 - 程序执行完成！
+2026-02-27 19:54:22,936 - agent - INFO - vector_store.py:41 - 已清理旧的Chroma数据目录
+2026-02-27 19:54:23,747 - agent - INFO - vector_store.py:64 - Chroma向量库初始化成功（Windows纯Python模式）
+2026-02-27 19:54:23,747 - agent - INFO - vector_store.py:74 - 文本分割器初始化成功
+2026-02-27 19:54:23,748 - agent - INFO - vector_store.py:153 - D:\pycode\travel_agent\data\扫地机器人100问2.txt 已处理过，跳过
+2026-02-27 19:54:23,749 - agent - INFO - vector_store.py:153 - D:\pycode\travel_agent\data\扫拖一体机器人100问.txt 已处理过，跳过
+2026-02-27 19:54:23,749 - agent - INFO - vector_store.py:153 - D:\pycode\travel_agent\data\故障排除.txt 已处理过，跳过
+2026-02-27 19:54:23,750 - agent - INFO - vector_store.py:153 - D:\pycode\travel_agent\data\维护保养.txt 已处理过，跳过
+2026-02-27 19:54:23,751 - agent - INFO - vector_store.py:153 - D:\pycode\travel_agent\data\选购指南.txt 已处理过，跳过
+2026-02-27 19:54:23,751 - agent - INFO - vector_store.py:186 - 文档加载完成，共成功处理 0 个文件
+2026-02-27 19:54:24,356 - agent - INFO - vector_store.py:202 - 
+检索到 0 条结果：
+2026-02-27 19:54:24,356 - agent - INFO - vector_store.py:207 - 程序执行完成！
+2026-02-27 19:56:14,230 - agent - INFO - vector_store.py:41 - 已清理旧的Chroma数据目录
+2026-02-27 19:56:15,152 - agent - INFO - vector_store.py:64 - Chroma向量库初始化成功（Windows纯Python模式）
+2026-02-27 19:56:15,152 - agent - INFO - vector_store.py:74 - 文本分割器初始化成功
+2026-02-27 19:56:15,153 - agent - INFO - vector_store.py:153 - D:\pycode\travel_agent\data\扫地机器人100问2.txt 已处理过，跳过
+2026-02-27 19:56:15,154 - agent - INFO - vector_store.py:153 - D:\pycode\travel_agent\data\扫拖一体机器人100问.txt 已处理过，跳过
+2026-02-27 19:56:15,155 - agent - INFO - vector_store.py:153 - D:\pycode\travel_agent\data\故障排除.txt 已处理过，跳过
+2026-02-27 19:56:15,155 - agent - INFO - vector_store.py:153 - D:\pycode\travel_agent\data\维护保养.txt 已处理过，跳过
+2026-02-27 19:56:15,156 - agent - INFO - vector_store.py:153 - D:\pycode\travel_agent\data\选购指南.txt 已处理过，跳过
+2026-02-27 19:56:15,156 - agent - INFO - vector_store.py:186 - 文档加载完成，共成功处理 0 个文件
+2026-02-27 19:56:15,777 - agent - INFO - vector_store.py:202 - 
+检索到 0 条结果：
+2026-02-27 19:56:15,777 - agent - INFO - vector_store.py:207 - 程序执行完成！
+2026-02-27 20:02:35,453 - agent - INFO - vector_store.py:43 - 已清理旧的Chroma数据目录，避免参数冲突
+2026-02-27 20:02:36,316 - agent - INFO - vector_store.py:65 - Chroma向量库初始化成功（Windows纯Python模式）
+2026-02-27 20:02:36,316 - agent - INFO - vector_store.py:75 - 文本分割器初始化成功
+2026-02-27 20:02:36,318 - agent - INFO - vector_store.py:161 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-02-27 20:02:36,319 - agent - INFO - vector_store.py:161 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-02-27 20:02:36,321 - agent - INFO - vector_store.py:161 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt内容已经存在知识库内，跳过
+2026-02-27 20:02:36,322 - agent - INFO - vector_store.py:161 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt内容已经存在知识库内，跳过
+2026-02-27 20:02:36,323 - agent - INFO - vector_store.py:161 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt内容已经存在知识库内，跳过
+2026-02-27 20:02:36,323 - agent - INFO - vector_store.py:218 - 文档加载完成，共成功处理 0 个文件
+2026-02-27 20:02:36,957 - agent - INFO - vector_store.py:248 - 
+检索到0条相关结果：
+2026-02-27 20:02:36,957 - agent - INFO - vector_store.py:254 - 程序执行完成！
+2026-02-27 20:02:57,982 - agent - INFO - vector_store.py:43 - 已清理旧的Chroma数据目录，避免参数冲突
+2026-02-27 20:02:58,818 - agent - INFO - vector_store.py:65 - Chroma向量库初始化成功（Windows纯Python模式）
+2026-02-27 20:02:58,819 - agent - INFO - vector_store.py:75 - 文本分割器初始化成功
+2026-02-27 20:02:58,820 - agent - INFO - vector_store.py:161 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-02-27 20:02:58,821 - agent - INFO - vector_store.py:161 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-02-27 20:02:58,822 - agent - INFO - vector_store.py:161 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt内容已经存在知识库内，跳过
+2026-02-27 20:02:58,824 - agent - INFO - vector_store.py:161 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt内容已经存在知识库内，跳过
+2026-02-27 20:02:58,825 - agent - INFO - vector_store.py:161 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt内容已经存在知识库内，跳过
+2026-02-27 20:02:58,825 - agent - INFO - vector_store.py:218 - 文档加载完成，共成功处理 0 个文件
+2026-02-27 20:02:59,489 - agent - INFO - vector_store.py:248 - 
+检索到0条相关结果：
+2026-02-27 20:02:59,489 - agent - INFO - vector_store.py:254 - 程序执行完成！
+2026-02-27 20:04:43,420 - agent - INFO - vector_store.py:27 - 嵌入模型正常，向量维度：1024
+2026-02-27 20:04:43,420 - agent - INFO - vector_store.py:39 - 向量库初始化完成（检索功能正常）
+2026-02-27 20:04:43,426 - agent - INFO - vector_store.py:106 - 所有文档加载完成（检索可用）
+2026-02-27 20:04:44,042 - agent - INFO - vector_store.py:120 - 
+检索到 0 条结果
+2026-02-27 20:04:59,608 - agent - INFO - vector_store.py:27 - 嵌入模型正常，向量维度：1024
+2026-02-27 20:04:59,608 - agent - INFO - vector_store.py:39 - 向量库初始化完成（检索功能正常）
+2026-02-27 20:04:59,615 - agent - INFO - vector_store.py:106 - 所有文档加载完成（检索可用）
+2026-02-27 20:05:00,229 - agent - INFO - vector_store.py:120 - 
+检索到 0 条结果
+2026-02-27 20:07:16,799 - agent - INFO - vector_store.py:43 - 已清理旧的Chroma数据目录，避免参数冲突
+2026-02-27 20:07:17,743 - agent - INFO - vector_store.py:65 - Chroma向量库初始化成功（Windows纯Python模式）
+2026-02-27 20:07:17,743 - agent - INFO - vector_store.py:75 - 文本分割器初始化成功
+2026-02-27 20:07:17,746 - agent - INFO - vector_store.py:191 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt为TXT/PDF文件，分割后共41个分片
+2026-02-27 20:10:26,262 - agent - INFO - vector_store.py:35 - ✅ 嵌入模型验证通过，向量维度：1024
+2026-02-27 20:10:26,263 - agent - INFO - vector_store.py:39 - ✅ 内存向量库初始化成功（检索功能正常）
+2026-02-27 20:10:26,263 - agent - INFO - vector_store.py:49 - ✅ 文本分割器初始化成功
+2026-02-27 20:10:26,907 - agent - INFO - vector_store.py:69 - ✅ 已手动添加测试文档：迷路处理指南...
+2026-02-27 20:10:26,911 - agent - INFO - vector_store.py:111 - 找到5个允许的文件：('D:\\pycode\\travel_agent\\data\\扫地机器人100问2.txt', 'D:\\pycode\\travel_agent\\data\\扫拖一体机器人100问.txt', 'D:\\pycode\\travel_agent\\data\\故障排除.txt', 'D:\\pycode\\travel_agent\\data\\维护保养.txt', 'D:\\pycode\\travel_agent\\data\\选购指南.txt')
+2026-02-27 20:10:26,913 - agent - INFO - vector_store.py:89 - 正在加载文件：D:\pycode\travel_agent\data\扫地机器人100问2.txt
+2026-02-27 20:10:26,913 - agent - INFO - vector_store.py:94 - 读取TXT内容：# 扫地机器人常见问题及解答（100条）
+### 基础使用类
+1. **首次使用扫地机器人需要做什么...
+2026-02-27 20:10:31,398 - agent - INFO - vector_store.py:142 - ✅ D:\pycode\travel_agent\data\扫地机器人100问2.txt 成功入库41条数据
+2026-02-27 20:10:31,399 - agent - INFO - vector_store.py:89 - 正在加载文件：D:\pycode\travel_agent\data\扫拖一体机器人100问.txt
+2026-02-27 20:10:31,399 - agent - INFO - vector_store.py:94 - 读取TXT内容：# 扫拖一体机器人常见问题及解答（新增100条）
+### 拖扫功能融合类
+1. **扫拖一体机器人可...
+2026-02-27 20:10:36,779 - agent - INFO - vector_store.py:142 - ✅ D:\pycode\travel_agent\data\扫拖一体机器人100问.txt 成功入库51条数据
+2026-02-27 20:10:36,780 - agent - INFO - vector_store.py:89 - 正在加载文件：D:\pycode\travel_agent\data\故障排除.txt
+2026-02-27 20:10:36,780 - agent - INFO - vector_store.py:94 - 读取TXT内容：扫地/扫拖一体机器人故障检测与修复200条
+
+1. 故障现象：机器人开机无反应，指示灯不亮；检测：检...
+2026-02-27 20:10:46,273 - agent - INFO - vector_store.py:142 - ✅ D:\pycode\travel_agent\data\故障排除.txt 成功入库100条数据
+2026-02-27 20:10:46,274 - agent - INFO - vector_store.py:89 - 正在加载文件：D:\pycode\travel_agent\data\维护保养.txt
+2026-02-27 20:10:46,275 - agent - INFO - vector_store.py:94 - 读取TXT内容：# 扫地机器人+扫拖一体机器人 维护保养200条（纯保养维度，分通用基础/扫地专属/扫拖一体拖地专属...
+2026-02-27 20:10:51,764 - agent - INFO - vector_store.py:142 - ✅ D:\pycode\travel_agent\data\维护保养.txt 成功入库53条数据
+2026-02-27 20:10:51,765 - agent - INFO - vector_store.py:89 - 正在加载文件：D:\pycode\travel_agent\data\选购指南.txt
+2026-02-27 20:10:51,765 - agent - INFO - vector_store.py:94 - 读取TXT内容：扫地/扫拖一体机器人选购指南200条
+
+1. 选购核心：优先明确使用场景，独居小户型侧重轻便灵活，多...
+2026-02-27 20:10:56,962 - agent - INFO - vector_store.py:142 - ✅ D:\pycode\travel_agent\data\选购指南.txt 成功入库48条数据
+2026-02-27 20:10:57,810 - agent - INFO - vector_store.py:159 - 
+========== 检索结果 ==========
+2026-02-27 20:10:57,810 - agent - INFO - vector_store.py:160 - 检索关键词：迷路
+2026-02-27 20:10:57,810 - agent - INFO - vector_store.py:161 - 检索到 3 条结果：
+2026-02-27 20:10:57,811 - agent - INFO - vector_store.py:168 - 程序执行完成！
+2026-02-27 20:18:22,926 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-02-27 20:18:22,926 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-02-27 20:18:22,927 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt内容已经存在知识库内，跳过
+2026-02-27 20:18:22,928 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt内容已经存在知识库内，跳过
+2026-02-27 20:18:22,928 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt内容已经存在知识库内，跳过
+2026-02-27 20:18:23,585 - agent - INFO - vector_store.py:139 - 
+检索到0条相关结果：
+2026-02-27 20:18:38,198 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-02-27 20:18:38,199 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-02-27 20:18:38,199 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt内容已经存在知识库内，跳过
+2026-02-27 20:18:38,200 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt内容已经存在知识库内，跳过
+2026-02-27 20:18:38,201 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt内容已经存在知识库内，跳过
+2026-02-27 20:18:38,882 - agent - INFO - vector_store.py:139 - 
+检索到0条相关结果：
+2026-02-27 20:19:20,438 - agent - INFO - vector_store.py:136 - ✅ 已手动添加测试文档：迷路处理指南
+2026-02-27 20:19:20,439 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-02-27 20:19:20,440 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-02-27 20:19:20,441 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt内容已经存在知识库内，跳过
+2026-02-27 20:19:20,442 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt内容已经存在知识库内，跳过
+2026-02-27 20:19:20,443 - agent - INFO - vector_store.py:85 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt内容已经存在知识库内，跳过
+2026-02-27 20:19:21,088 - agent - INFO - vector_store.py:147 - 
+检索到1条相关结果：
+2026-02-27 20:20:06,415 - agent - INFO - vector_store.py:136 - ✅ 已手动添加测试文档：迷路处理指南
+2026-02-27 20:20:06,417 - agent - INFO - vector_store.py:105 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt为TXT/PDF文件，分割后共41个分片
+2026-02-27 20:20:10,759 - agent - INFO - vector_store.py:113 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt 内容加载成功，共入库41条数据
+2026-02-27 20:20:10,761 - agent - INFO - vector_store.py:105 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt为TXT/PDF文件，分割后共51个分片
+2026-02-27 20:20:16,009 - agent - INFO - vector_store.py:113 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt 内容加载成功，共入库51条数据
+2026-02-27 20:20:16,010 - agent - INFO - vector_store.py:105 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt为TXT/PDF文件，分割后共100个分片
+2026-02-27 20:20:25,325 - agent - INFO - vector_store.py:113 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt 内容加载成功，共入库100条数据
+2026-02-27 20:20:25,327 - agent - INFO - vector_store.py:105 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt为TXT/PDF文件，分割后共53个分片
+2026-02-27 20:20:30,894 - agent - INFO - vector_store.py:113 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt 内容加载成功，共入库53条数据
+2026-02-27 20:20:30,896 - agent - INFO - vector_store.py:105 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt为TXT/PDF文件，分割后共48个分片
+2026-02-27 20:20:35,673 - agent - INFO - vector_store.py:113 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt 内容加载成功，共入库48条数据
+2026-02-27 20:20:36,293 - agent - INFO - vector_store.py:147 - 
+检索到3条相关结果：
+2026-02-27 20:27:50,560 - agent - INFO - vector_store.py:115 - ✅ 已手动添加测试文档：迷路处理指南
+2026-02-27 20:27:50,561 - agent - INFO - vector_store.py:84 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt为TXT/PDF文件，分割后共41个分片
+2026-02-27 20:27:55,218 - agent - INFO - vector_store.py:92 - [加载知识库]D:\pycode\travel_agent\data\扫地机器人100问2.txt 内容加载成功，共入库41条数据
+2026-02-27 20:27:55,219 - agent - INFO - vector_store.py:84 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt为TXT/PDF文件，分割后共51个分片
+2026-02-27 20:28:00,714 - agent - INFO - vector_store.py:92 - [加载知识库]D:\pycode\travel_agent\data\扫拖一体机器人100问.txt 内容加载成功，共入库51条数据
+2026-02-27 20:28:00,716 - agent - INFO - vector_store.py:84 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt为TXT/PDF文件，分割后共100个分片
+2026-02-27 20:28:10,313 - agent - INFO - vector_store.py:92 - [加载知识库]D:\pycode\travel_agent\data\故障排除.txt 内容加载成功，共入库100条数据
+2026-02-27 20:28:10,314 - agent - INFO - vector_store.py:84 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt为TXT/PDF文件，分割后共53个分片
+2026-02-27 20:28:15,752 - agent - INFO - vector_store.py:92 - [加载知识库]D:\pycode\travel_agent\data\维护保养.txt 内容加载成功，共入库53条数据
+2026-02-27 20:28:15,754 - agent - INFO - vector_store.py:84 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt为TXT/PDF文件，分割后共48个分片
+2026-02-27 20:28:20,980 - agent - INFO - vector_store.py:92 - [加载知识库]D:\pycode\travel_agent\data\选购指南.txt 内容加载成功，共入库48条数据
+2026-02-27 20:28:21,654 - agent - INFO - vector_store.py:126 - 
+检索到3条相关结果：
+2026-02-27 20:31:05,571 - agent - INFO - file_handler.py:98 - [JSONL加载]成功加载D:\pycode\travel_agent\data\景点推荐.jsonl，共367条有效数据
+2026-02-27 20:31:05,571 - agent - INFO - vector_store.py:77 - [加载知识库]D:\pycode\travel_agent\data\景点推荐.jsonl为JSONL文件，跳过文本分割，共367条数据
+2026-02-27 20:31:40,677 - agent - INFO - vector_store.py:92 - [加载知识库]D:\pycode\travel_agent\data\景点推荐.jsonl 内容加载成功，共入库367条数据
+2026-02-27 20:31:41,312 - agent - INFO - vector_store.py:115 - 
+检索到3条相关结果：
+2026-02-27 21:49:46,025 - agent - INFO - file_handler.py:98 - [JSONL加载]成功加载D:\pycode\travel_agent\data\景点推荐.jsonl，共367条有效数据
+2026-02-27 21:49:46,025 - agent - INFO - vector_store.py:77 - [加载知识库]D:\pycode\travel_agent\data\景点推荐.jsonl为JSONL文件，跳过文本分割，共367条数据
+2026-02-27 21:50:43,902 - agent - INFO - vector_store.py:92 - [加载知识库]D:\pycode\travel_agent\data\景点推荐.jsonl 内容加载成功，共入库367条数据
+2026-02-27 22:02:33,386 - agent - INFO - file_handler.py:98 - [JSONL加载]成功加载D:\pycode\travel_agent\data\景点推荐.jsonl，共367条有效数据
+2026-02-27 22:02:33,386 - agent - INFO - vector_store.py:77 - [加载知识库]D:\pycode\travel_agent\data\景点推荐.jsonl为JSONL文件，跳过文本分割，共367条数据
+2026-02-27 22:04:09,488 - agent - INFO - vector_store.py:92 - [加载知识库]D:\pycode\travel_agent\data\景点推荐.jsonl 内容加载成功，共入库367条数据
